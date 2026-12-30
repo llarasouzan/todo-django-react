@@ -2,6 +2,16 @@
 
 Uma aplicação web completa de gerenciamento de tarefas desenvolvida com React (frontend) e Django REST Framework (backend).
 
+## 📸 Telas
+
+![Painel com os totais e as tarefas recentes](capturas/painel.png)
+
+| Tarefas | Categorias |
+| --- | --- |
+| ![Lista de tarefas com filtros, prioridade e prazo](capturas/tarefas.png) | ![Categorias com cor e descrição](capturas/categorias.png) |
+
+As pessoas e as tarefas das imagens são fictícias.
+
 ## 🚀 Funcionalidades
 
 ### Obrigatórias
